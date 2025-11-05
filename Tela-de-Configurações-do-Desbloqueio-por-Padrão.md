@@ -1,4 +1,4 @@
-# 2 
+# 2 Encontre o código fonte que controla a tela de configurações do desbloqueio por padrão
 
 2.0.1 Método que escolhe qual Activity será a próxima de acordo com a opção selecionada
 
