@@ -1,6 +1,8 @@
 # Integrantes
-- Paulo
-- Arthur Matias
+- Rayron Magalhaes
+- Arthur Silva Matias
+- Paulo Vitor de Castro Freitas
+
 
 # Índice
 
