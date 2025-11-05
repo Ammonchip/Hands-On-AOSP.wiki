@@ -2,7 +2,8 @@
 - Rayron Magalhaes
 - Arthur Silva Matias
 - Paulo Vitor de Castro Freitas
-
+- Josinel Da Silva Galucio
+- Roger Mateus França da Silva 
 
 # Índice
 
