@@ -6,4 +6,7 @@
 
 # Índice
 
-[Explorando o Código Fonte da Tela de Desbloqueio](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Explorando-o-C%C3%B3digo-Fonte-da-Tela-de-Desbloqueio)
+- [Explorando o Código Fonte da Tela de Desbloqueio](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Explorando-o-C%C3%B3digo-Fonte-da-Tela-de-Desbloqueio)
+
+- [Tela de Configurações do Desbloqueio por Padrão
+](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Tela-de-Configura%C3%A7%C3%B5es-do-Desbloqueio-por-Padr%C3%A3o)
