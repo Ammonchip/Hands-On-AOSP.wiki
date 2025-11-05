@@ -19,3 +19,6 @@ Notamos a estrutura do path : ```frameworks/base/packages/SystemUI/res-keyguard/
 - Rayron Magalhaes
 - Arthur Silva Matias
 - Paulo Vitor de Castro Freitas
+
+## 1-2
+
