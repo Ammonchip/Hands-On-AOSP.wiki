@@ -22,3 +22,6 @@ Notamos a estrutura do path : ```frameworks/base/packages/SystemUI/res-keyguard/
 
 ## 1-2
 
+<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>
+
+
