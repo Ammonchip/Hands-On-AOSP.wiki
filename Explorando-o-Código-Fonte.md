@@ -2,7 +2,10 @@
 
 ### Como Descobrimos
 Pesquisamos "Enter your pattern", em seguidas fomos vendos os resultados que não estavam no projeto "Car".
-Até que por fim descobrimos o arquivo no seguinte path: ```frameworks/base/packages/SystemUI/res-keyguard/values/strings.xml```.
+Até que por fim descobrimos o arquivo no seguinte path: 
+```
+frameworks/base/packages/SystemUI/res-keyguard/values/strings.xml
+```
 
 <img width="1910" height="907" alt="Screenshot_20251104_194221" src="https://github.com/user-attachments/assets/924acaec-51ba-4759-b742-d97b59810663" />
 
