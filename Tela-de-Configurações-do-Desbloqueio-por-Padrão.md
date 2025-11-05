@@ -14,7 +14,7 @@ O método updateUnlockMethodAndFinish(int quality, boolean disabled, boolean cho
 Ele valida se o usuário confirmou a senha anterior, determina o tipo de bloqueio selecionado e cria o Intent correto usando getIntentForUnlockMethod().
 Por fim, executa o comando startActivityForResult(intent, ...), que efetivamente abre a tela de configuração correspondente (como ChooseLockPattern.java para o padrão ou ChooseLockPassword.java para o PIN/senha)
 
-2.0.3 Mostre um print e uma breve descrição da classe que controla a tela de configurações do método de desbloqueio padrão
+### 2.0.3 Mostre um print e uma breve descrição da classe que controla a tela de configurações do método de desbloqueio padrão
 
 <img width="950" height="419" alt="Screenshot_20251104_204330" src="https://github.com/user-attachments/assets/927e6170-c2b6-4cfd-8b63-c4f007ae1d5e" />
 
