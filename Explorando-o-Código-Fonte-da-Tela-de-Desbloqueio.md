@@ -21,7 +21,13 @@ Notamos a estrutura do path : ```frameworks/base/packages/SystemUI/res-keyguard/
 - Paulo Vitor de Castro Freitas
 
 ## 1-2
-```
-<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>
-```
+
+### 1-2-1 Como Descobrimos
+
+Pesquisando "Choose a new screen lock" no android code search, encontramos o arquivo strings.xml em ``` packages/apps/Settings/res/values/strings.xml ``` com a tag name da string ```<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>``` em seguida o servidor do android code search caiu e precisamos usar o aosp local que temos nas máquinas do lab para pesquisar os arquivo que utiliza a tag name da string, procurando encontramos o codigo fonte em ```packages/apps/Settings/src/com/android/settings/password/ChooseLockGeneric.java - 379``` 
+
+### 1-2-2 Contribuidores
+- Rayron Magalhaes
+- Arthur Silva Matias
+- Paulo Vitor de Castro Freitas
 
