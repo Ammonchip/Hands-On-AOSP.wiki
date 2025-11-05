@@ -24,3 +24,13 @@ A classe ChooseLockPattern, localizada em packages/apps/Settings/src/com/android
 alunos: 
 rayron magalhaes
 
+# 2-1 Método que escolhe qual Activity será a próxima de acordo com a opção selecionada
+
+```packages/apps/Settings/src/com/android/settings/password/ScreenLockType.java```
+
+<img width="951" height="1039" alt="image" src="https://github.com/user-attachments/assets/65d317a3-9d48-4264-9e14-b6016bcdefba" />
+
+A atributo quality serve para escolher o tipo de lock screen que será utiliada conforme documentado na imagem a seguir
+<img width="961" height="1037" alt="image" src="https://github.com/user-attachments/assets/4d7cd9d1-27fd-4a5a-820b-95f736b09823" />
+
+
