@@ -16,3 +16,5 @@
 - [Multiplas telas de configuração](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Multiplas-telas-de-configura%C3%A7%C3%A3o)
 
 - [Git e Diagrama de sequência](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Git-e-Diagrama-de-Sequ%C3%AAncia)
+- [Alterando Código ](https://github.com/Ammonchip/Hands-On-AOSP/wiki/Alterando-C%C3%B3digo)
+
