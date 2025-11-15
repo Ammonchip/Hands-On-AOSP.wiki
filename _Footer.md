@@ -2,9 +2,7 @@
 **-  Encontrar o Enum que define cada uma dessas variaçõe.**
 
 Acessamos o Android Code Search (cs.android.com) e pesquisamos pelo caminho: 
-file:pack
-
-ages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java. 
+file:packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java. 
 Dentro do arquivo encontramos o enum Stage, que define os estados da tela.
 
 ![IMG-20251105-WA0034](https://github.com/user-attachments/assets/8a98d3f4-081f-4418-b221-03730c47baa5)
