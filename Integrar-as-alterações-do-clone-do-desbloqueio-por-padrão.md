@@ -1,0 +1,3 @@
+Após finalizar os três arquivos principais, realizamos a integração do código e confirmamos que o repositório estava atualizado. **O processo de integração foi facilitado pelo diagrama de sequência**, que deixou claro o fluxo entre as três classes principais — `ChooseLockGeneric`, `ScreenLockType` e `ChooseLockDevtitans`. Com isso, ficou muito mais simples visualizar onde cada método deveria se conectar e como essas classes interagem diretamente no processo de seleção do método de bloqueio.
+
+Entretanto, **não conseguimos compilar as alterações devido a imprevistos**, o que impediu a validação final do projeto. Mesmo assim, toda a integração lógica entre os módulos foi concluída conforme o comportamento estabelecido no diagrama.
